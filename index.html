@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FarmLink - From Farm to Heart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&family=Noto+Sans:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Sans+Telugu:wght@400;700&family=Noto+Sans+Malayalam:wght@400;700&family=Noto+Sans+Kannada:wght@400;700&family=Noto+Sans+Bengali:wght@400;700&family=Noto+Sans+Oriya:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'Noto Sans', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans Malayalam', 'Noto Sans Kannada', 'Noto Sans Bengali', 'Noto Sans Oriya', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+            },
+            colors: {
+              // Base brand colors (Legacy/Global)
+              farm: {
+                green: '#2F855A',
+                dark: '#22543D',
+                light: '#C6F6D5',
+                cream: '#FDFBF7',
+              },
+              // Farmer Theme (Earthy, Soil, Clay, Harvest)
+              farmer: {
+                bg: '#FAF8F5',       // Warm linen/Paper
+                primary: '#9C6644',  // Sandstone/Clay
+                secondary: '#B08968',// Light earth
+                dark: '#432818',     // Dark soil/Espresso
+                text: '#5E4B35',     // Warm Brown-gray
+                accent: '#E6CCB2',   // Beige
+                border: '#DDB892',   // Tan border
+                surface: '#FFFFFF',  // White surface
+              },
+              // Consumer Theme (Fresh, Mint, Water, Leaf)
+              consumer: {
+                bg: '#F0FDF9',       // Azure/Mint mist
+                primary: '#059669',  // Emerald 600
+                secondary: '#34D399',// Emerald 400
+                dark: '#064E3B',     // Deep Emerald
+                text: '#374151',     // Cool Gray 700
+                accent: '#A7F3D0',   // Soft Mint
+                border: '#D1FAE5',   // Very light mint border
+                surface: '#FFFFFF',  // White surface
+              },
+              gray: {
+                850: '#1f2937',
+                900: '#111827',
+                950: '#030712',
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-farm-cream dark:bg-gray-950 text-gray-800 dark:text-gray-100 antialiased selection:bg-farm-green selection:text-white transition-colors duration-300">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

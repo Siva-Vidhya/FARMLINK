@@ -1,0 +1,18 @@
+You are Gemini CLI. I have a React app from Google AI Studio (Farmlinkz) with App.tsx and package.json.
+Your job:
+
+1.Inside my current folder (Farmlinkz), set it up as an Expo React Native project called "FarmLink". Do not create any new folder outside this one.
+
+2.Replace the starter App.tsx with my AI Studio App.tsx.
+
+3.Merge dependencies and install them.
+
+4.Run expo prebuild so I get android/ and ios/ folders.
+
+5.Use the package name: com.farmlink.app
+
+6.Do not generate app icon.I will provide my own 1024x1024 icon.
+
+7.Verify Gradle files and AndroidManifest.xml are correct and error-free.
+
+8.Stop after confirming the android/ folder is fully ready for Android Studio.
